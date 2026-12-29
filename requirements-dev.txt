@@ -2,10 +2,10 @@
 # that the service code actually imports, plus the test tooling. The full
 # runtime/Docker dependency set (incl. the unused ML extras) lives in
 # requirements.txt.
-fastapi==0.168.3
+fastapi==0.168.5
 uvicorn[standard]==0.58.0
 python-decouple==3.8
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 langchain-core==1.4.8
 langchain-openai==1.3.3
 openai==2.44.0
